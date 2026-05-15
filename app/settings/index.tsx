@@ -1,6 +1,6 @@
 import { Link } from "expo-router";
-import { ThemedText } from "@/components/themed-text";
-import { ScreenContent } from "@/components/screen-content";
+import { ScreenContent } from "../../components/screen-content";
+import { ThemedText } from "../../components/themed-text";
 
 export default function SettingsScreen() {
   return (
