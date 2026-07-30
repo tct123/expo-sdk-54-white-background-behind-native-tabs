@@ -4,7 +4,7 @@
  */
 
 import { useColorScheme } from "react-native";
-import { Colors } from "../../constants/theme";
+import { Colors } from "../constants/theme";
 
 export function useThemeColor(
   props: { light?: string; dark?: string },

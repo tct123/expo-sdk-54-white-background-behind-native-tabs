@@ -6,7 +6,6 @@ export default function SettingsScreen() {
   return (
     <ScreenContent>
       <ThemedText type="title">Settings</ThemedText>
-
       <Link href="/settings/screen-2">
         <ThemedText type="link">Go to screen 2</ThemedText>
       </Link>
