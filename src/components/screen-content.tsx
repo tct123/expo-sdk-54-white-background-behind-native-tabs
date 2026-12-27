@@ -1,5 +1,5 @@
-import { StyleSheet } from "react-native";
 import { PropsWithChildren } from "react";
+import { StyleSheet } from "react-native";
 
 import { ThemedView } from "./themed-view";
 

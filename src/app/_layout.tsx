@@ -1,9 +1,9 @@
+import { NativeTabs } from "expo-router/native-tabs";
 import {
   DarkTheme,
   DefaultTheme,
   ThemeProvider,
 } from "expo-router/react-navigation";
-import { NativeTabs } from "expo-router/unstable-native-tabs";
 import { StatusBar } from "expo-status-bar";
 import { useColorScheme } from "react-native";
 
